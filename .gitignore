@@ -8,3 +8,4 @@ __pycache__/
 *.sqlite3
 chromaDB/
 football_faiss_index/
+env.txt
